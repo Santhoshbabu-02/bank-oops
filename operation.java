@@ -1,7 +1,7 @@
 public class operation {
     public static void main(String[] args) {
-        int a = 10;
-        int b = 5;
+        int a = 100;
+        int b = 500;
 
         // Addition
         int sum = a + b;
