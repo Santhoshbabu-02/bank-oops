@@ -2,6 +2,8 @@ public class operation {
     public static void main(String[] args) {
         int a = 100000000;
         int b = 50000000;
+        int c = 100;
+        int d = 500;
 
         // Addition
         int sum = a + b;
